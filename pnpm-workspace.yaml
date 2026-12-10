@@ -1,0 +1,6 @@
+allowBuilds:
+  '@vscode/vsce-sign': true
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - ovsx@1.5.0
